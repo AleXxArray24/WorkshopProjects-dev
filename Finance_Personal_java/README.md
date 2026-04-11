@@ -10,7 +10,6 @@ Nuestra aplicación está diseñada bajo el concepto de "Simplicidad y Control".
 
 * **Gestión de Cuentas:** Administra múltiples cuentas bancarias o efectivo desde un solo lugar.
 * **Seguimiento de Ingresos y Gastos:** Registro detallado de cada movimiento financiero.
-* **Gráficos Interactivos:** Visualización dinámica de tus hábitos de consumo.
 * **Historial de Transacciones:** Consulta completa de movimientos pasados para un orden impecable.
 * **Visualización Resumida:** Un tablero (Dashboard) principal con el estado actual de tus finanzas.
 * **Objetivos de Ahorro:** Define metas y haz seguimiento de cuánto te falta para lograrlas.
@@ -29,10 +28,6 @@ Para garantizar la seguridad de tus datos, contamos con un sistema de autenticac
 | ![Login](./Image/INICIO_DE_SESION.png) | ![Registro](./Image/REGISTRO.png) |
 
 ---
-
-### Gestión y Monitoreo
-Controla cada centavo con nuestras herramientas de seguimiento.
-
 #### Pantalla Principal (Dashboard)
 ![Inicio](./Image/INICIO.png)
 
