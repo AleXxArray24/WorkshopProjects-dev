@@ -10,7 +10,7 @@ Este es el proyecto principal de gestión financiera, diseñado para resolver la
 ### 📋 Funcionalidades Core
 * **Gestión de Cuentas y Saldos:** Control multicuenta en tiempo real.
 * **Seguimiento de Flujos:** Categorización detallada de Ingresos vs. Gastos.
-* **Visualización de Datos:** Gráficos interactivos para análisis de hábitos de consumo.
+* **Visualización de Datos:** Historial de movimientos.
 * **Módulo de Ahorro:** Definición y seguimiento de objetivos financieros.
 
 
