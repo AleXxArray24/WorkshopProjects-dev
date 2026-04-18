@@ -61,12 +61,7 @@ public class GASTOS extends javax.swing.JPanel {
         JOptionPane.showMessageDialog(null, "Error al cargar las cuentas: " + e.getMessage());
     }
 }
-    
-    
-    
-    
-    
-    
+      
    
     /**
      * This method is called from within the constructor to initialize the form.

@@ -11,6 +11,10 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import javax.swing.JOptionPane;
 import javax.swing.table.DefaultTableModel;
+import personal_finance_managment.LinearRegressionUtil;
+import java.awt.Color;
+import java.awt.Font;
+import javax.swing.JLabel;
 
 /**
  *
@@ -30,8 +34,7 @@ public class INICIO extends javax.swing.JPanel {
         tabla_inicio();
         transacciones();
         actualizacion_barra_progreso();
-        
-          
+        prediccion_gastos();
     }
     
     private void tabla_inicio() {
@@ -194,6 +197,21 @@ public class INICIO extends javax.swing.JPanel {
         }
     }
     
+    private void prediccion_gastos() {
+        // Calcular predicción
+        double nextMonthPrediction = LinearRegressionUtil.predictNextMonthExpense(UserSession.userId);
+        
+        // Crear el Label dinámicamente
+        JLabel predictionLabel = new JLabel(String.format("Predicción sgte mes: $%.2f", nextMonthPrediction));
+        predictionLabel.setFont(new Font("Segoe UI", Font.BOLD, 12));
+        predictionLabel.setForeground(new Color(204, 0, 0)); // Rojo oscuro para resaltar el gasto proyectado
+        predictionLabel.setBounds(10, 185, 210, 25);
+        
+        // Añadir el label al panel de gastos (jPanel12)
+        jPanel12.add(predictionLabel);
+        jPanel12.revalidate();
+        jPanel12.repaint();
+    }
     
 
     /**
