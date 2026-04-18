@@ -252,6 +252,17 @@ private void jButton1ActionPerformed(java.awt.event.ActionEvent evt) {// GEN-FIR
             return; // Salir del método si hay campos vacíos
         }
 
+        // Validar que el nombre de usuario no contenga símbolos especiales (!#$":_, etc.)
+        if (!username1.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
+            JOptionPane.showMessageDialog(null, "El nombre de usuario contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
+            return;
+        }
+
+        if (!name1.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
+            JOptionPane.showMessageDialog(null, "El nombre contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
+            return;
+        }
+
         // Verificar las restricciones de la contraseña (se refiere a un método no mostrado aquí)
         passwordRestrictions(password1);
 

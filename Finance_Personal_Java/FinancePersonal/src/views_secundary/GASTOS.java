@@ -359,7 +359,12 @@ public class GASTOS extends javax.swing.JPanel {
     
     private void addExpenseCategoryFunction(String expenseCategory) {
 
-        if (!expenseCategory.isEmpty()) {
+        if (!expenseCategory.isEmpty()) {        
+             // Validación de símbolos y caracteres extraños
+            if (!expenseCategory.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
+                JOptionPane.showMessageDialog(null, "El nombre de la categoría contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
+                return;
+            }
             try {
                 
                 DatabaseManager.connect(); // CONEXION CON LA BASE DE DATOS

@@ -211,6 +211,11 @@ public class CUENTAS extends javax.swing.JPanel {
      
     String accountName = jTextField1.getText().trim(); 
         if (!accountName.isEmpty()) {
+             // Validación de símbolos y caracteres extraños (incluyendo !#$"! : _ ,)
+            if (!accountName.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
+                JOptionPane.showMessageDialog(null, "El nombre de la cuenta contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
+                return;
+            }
             try {
                 DatabaseManager.connect(); // llamado a la base de datos
 
