@@ -248,11 +248,7 @@ public class INGRESOS extends javax.swing.JPanel {
         // se verifica si se proporciona el monto del ingreso 
         if (!incomeSource.isEmpty() && !incomeSource.equals("--SELECCIONAR--")) {
           
-            if (!incomeAmountText.isEmpty()) {
-                if (!incomeSourceName.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
-                JOptionPane.showMessageDialog(null, "El nombre de la fuente de ingreso contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
-                return;
-                }    
+            if (!incomeAmountText.isEmpty()) {  
                 // se verifica si el monto del ingreso es un número valido 
                 try {
                     int amount = (int) Double.parseDouble(incomeAmountText);
@@ -338,6 +334,10 @@ public class INGRESOS extends javax.swing.JPanel {
 
         // Comprobar si el nombre de la fuente de ingresos no está vacio 
         if (!incomeSourceName.isEmpty()) {
+            if (!incomeSourceName.matches("^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\\s\\-]+$")) {
+                JOptionPane.showMessageDialog(null, "El nombre de la fuente de ingreso contiene símbolos inválidos. Por favor, use solo letras, números, espacios o guiones.");
+                return;
+                } 
             try {
                                 
                 DatabaseManager.connect(); // CONEXION CON LA BASE DE DATOS
